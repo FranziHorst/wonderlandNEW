@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Wonderland – Design Studio von Franziska Horst</title>
+  <meta name="description" content="Studio Wonderland by Franziska Horst – Branding, Design und Webentwicklung, die Marken in Bewegung bringen.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-bar"></div>
+    <div class="preloader-bar"></div>
+    <div class="preloader-bar"></div>
+    <div class="preloader-bar"></div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <div class="nav-left">
+        <a href="#" class="nav-logo" aria-label="Studio Wonderland">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 4h12v12H4zM20 4h12v12H20zM4 20h12v12H4z" fill="currentColor"/>
+            <circle cx="26" cy="26" r="6" fill="currentColor"/>
+          </svg>
+        </a>
+        <nav class="nav-links" aria-label="Hauptnavigation">
+          <a href="#" class="nav-link"><span class="nav-link_text"><span>Home</span><span>Home</span></span></a>
+          <a href="#studio" class="nav-link"><span class="nav-link_text"><span>Studio</span><span>Studio</span></span></a>
+          <a href="#works" class="nav-link"><span class="nav-link_text"><span>Arbeiten</span><span>Arbeiten</span></span></a>
+          <a href="#pricing" class="nav-link"><span class="nav-link_text"><span>Preise</span><span>Preise</span></span></a>
+        </nav>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Sekundäre Navigation">
+          <a href="#news" class="nav-link"><span class="nav-link_text"><span>News &amp; Insights</span><span>News &amp; Insights</span></span></a>
+          <a href="#faq" class="nav-link"><span class="nav-link_text"><span>FAQ</span><span>FAQ</span></span></a>
+        </nav>
+        <a href="#contact" class="pill-button is-light"><span class="pill-button_text"><span>Kontakt</span><span>Kontakt</span></span></a>
+        <button class="nav-burger" id="navBurger" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#studio">Studio</a>
+    <a href="#works">Arbeiten</a>
+    <a href="#pricing">Preise</a>
+    <a href="#news">News &amp; Insights</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Kontakt</a>
+  </div>
+
+  <main id="smooth-wrapper">
+    <div id="smooth-content">
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-card">
+        <div class="hero-media" data-parallax>
+          <img src="https://picsum.photos/seed/wonderland-hero/1800/1350" alt="" class="hero-image" fetchpriority="high">
+          <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+        <aside class="hero-glass" data-reveal>
+          <div class="hero-glass_content">
+            <span class="hero-glass_icon">©</span>
+            <span class="hero-glass_label">Ideen, die Marken bewegen</span>
+            <p>Wir verbinden Strategie, Design und Technologie zu Markenerlebnissen, die dein Unternehmen auf das nächste Level heben. Klar, mutig und mit Liebe zum Detail.</p>
+          </div>
+          <div class="hero-glass_image">
+            <img src="https://picsum.photos/seed/wonderland-glass/400/600" alt="">
+          </div>
+        </aside>
+
+        <div class="hero-bottom">
+          <div class="hero-heading-group">
+            <h1 class="wordmark" data-split-letters aria-label="wonderland">wonderland</h1>
+            <span class="wordmark-sub" data-reveal-fade>studio</span>
+          </div>
+          <p class="hero-copy" data-reveal-fade>Studio Wonderland by Franziska Horst. Wir verwandeln Ideen in Marken, die wachsen. Gemeinsam gestalten wir Lösungen, die wirklich etwas bewegen.</p>
+        </div>
+
+        <a href="#services" class="scroll-down" data-reveal-fade>
+          <span>Scroll down</span>
+          <svg class="scroll-down_wave" viewBox="0 0 28 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 6c3-5 6-5 9 0s6 5 9 0 6-5 9 0" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-services" id="services">
+      <div class="container-large">
+        <div class="section-head">
+          <div class="section-head_text">
+            <span class="eyebrow" data-reveal>Leistungen</span>
+            <p class="heading-h6" data-reveal>Klare Gedanken, mutige Gestaltung und ein Gespür für das, was Marken morgen ausmacht.</p>
+          </div>
+          <a href="#leistungen" class="pill-button is-grey" data-reveal><span class="pill-button_text"><span>Unsere Leistungen</span><span>Unsere Leistungen</span></span></a>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-reveal>
+            <div class="service-card_image"><img src="https://picsum.photos/seed/wonderland-s1/900/740" alt=""></div>
+            <span class="service-card_label">Branding</span>
+            <p>Wir entwickeln stimmige Markenidentitäten, von Logo und Typografie bis zur Tonalität. Alles ausgerichtet auf deine Vision.</p>
+          </article>
+          <article class="service-card" data-reveal>
+            <div class="service-card_image"><img src="https://picsum.photos/seed/wonderland-s2/900/740" alt=""></div>
+            <span class="service-card_label">Design</span>
+            <p>Von Webdesign bis Produkt-Interface gestalten wir Visuals, die nicht nur schön sind, sondern intuitiv und nutzerzentriert.</p>
+          </article>
+          <article class="service-card" data-reveal>
+            <div class="service-card_image"><img src="https://picsum.photos/seed/wonderland-s3/900/740" alt=""></div>
+            <span class="service-card_label">Development</span>
+            <p>Ob Webflow, Custom Code oder CMS-Integration: Wir bauen schnelle, responsive Websites, die genau auf deine Ziele einzahlen.</p>
+          </article>
+        </div>
+
+        <div class="center-link" data-reveal>
+          <a href="#contact" class="text-link"><span class="text-link_inner"><span>Let's connect</span><span>Let's connect</span></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statement -->
+    <section class="section section-statement" id="studio">
+      <div class="container-medium">
+        <h2 class="heading-statement" data-reveal>Mit modernen Design-Tools und klaren Workflows gestalten, bauen <span class="highlight-text">und animieren</span> wir mit Präzision, damit deine Marke bei jedem Schritt die Kontrolle behält.</h2>
+      </div>
+    </section>
+
+    <!-- Works -->
+    <section class="section section-works" id="works">
+      <div class="container-medium">
+        <div class="works-grid">
+          <a href="#" class="works-card" data-reveal>
+            <div class="works-card_image">
+              <img src="https://picsum.photos/seed/wonderland-w1/1000/1000" alt="Nord">
+              <div class="works-card_logo"><span>nord<sup>©</sup></span></div>
+            </div>
+            <div class="works-card_content">
+              <h3>Nord</h3>
+              <p>Eine digitale Marke, die Natur und Technologie durch modernes, immersives Storytelling verbindet.</p>
+            </div>
+          </a>
+          <a href="#" class="works-card" data-reveal>
+            <div class="works-card_image">
+              <img src="https://picsum.photos/seed/wonderland-w2/1000/1000" alt="Haven">
+              <div class="works-card_logo"><span>haven<sup>©</sup></span></div>
+            </div>
+            <div class="works-card_content">
+              <h3>Haven</h3>
+              <p>Eine Beauty-Marke mit Haltung: Verpackung, Website und Kampagne aus einer Hand, ruhig und selbstbewusst.</p>
+            </div>
+          </a>
+          <a href="#" class="works-card" data-reveal>
+            <div class="works-card_image">
+              <img src="https://picsum.photos/seed/wonderland-w3/1000/1000" alt="Pulse">
+              <div class="works-card_logo"><span>pulse<sup>©</sup></span></div>
+            </div>
+            <div class="works-card_content">
+              <h3>Pulse</h3>
+              <p>Ein mutiges Rebranding, das ein performance-getriebenes Startup mit Tempo, Klarheit und Fokus auflädt.</p>
+            </div>
+          </a>
+          <a href="#" class="works-card" data-reveal>
+            <div class="works-card_image">
+              <img src="https://picsum.photos/seed/wonderland-w4/1000/1000" alt="Orbit">
+              <div class="works-card_logo"><span>orbit<sup>©</sup></span></div>
+            </div>
+            <div class="works-card_content">
+              <h3>Orbit</h3>
+              <p>Ein visuelles System zwischen Minimalismus und Bewegung, das einer Kreativmarke neues Leben einhaucht.</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="center-button" data-reveal>
+          <a href="#" class="primary-button">
+            <span class="primary-button_text"><span>Alle Projekte ansehen</span><span>Alle Projekte ansehen</span></span>
+            <span class="primary-button_arrow"><svg viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+
+        <div class="logo-grid" id="leistungen" data-reveal-stagger>
+          <div class="logo-tile">
+            <span class="logo-mark ">◍ nordlicht</span>
+            <div class="logo-tile_content">
+              <span class="logo-tile_label">Branding</span>
+              <p>Markenstrategie, Naming und visuelle Identitäten, die Haltung zeigen und in Erinnerung bleiben.</p>
+              <i class="logo-tile_dot"></i>
+            </div>
+          </div>
+          <div class="logo-tile">
+            <span class="logo-mark logo-mark_bold">N</span>
+            <div class="logo-tile_content">
+              <span class="logo-tile_label">UI/UX Design</span>
+              <p>Nutzerzentrierte Interfaces für Websites, Apps und Dashboards, schön und auf Conversion optimiert.</p>
+              <i class="logo-tile_dot"></i>
+            </div>
+          </div>
+          <div class="logo-tile">
+            <span class="logo-mark ">○ circle</span>
+            <div class="logo-tile_content">
+              <span class="logo-tile_label">Development</span>
+              <p>Von der Landingpage bis zur großen Website: responsive, schnell und skalierbar, gebaut mit Webflow.</p>
+              <i class="logo-tile_dot"></i>
+            </div>
+          </div>
+          <div class="logo-tile">
+            <span class="logo-mark logo-mark_bold">N</span>
+            <div class="logo-tile_content">
+              <span class="logo-tile_label">E-Commerce</span>
+              <p>Visuell starke, nutzerfreundliche Shop-Erlebnisse, die verkaufen und deine Marke online stärken.</p>
+              <i class="logo-tile_dot"></i>
+            </div>
+          </div>
+          <div class="logo-tile">
+            <span class="logo-mark ">◍ nordlicht</span>
+            <div class="logo-tile_content">
+              <span class="logo-tile_label">Motion</span>
+              <p>Wir bringen statische Visuals in Bewegung: sanfte Animationen und Micro-Interactions mit Wirkung.</p>
+              <i class="logo-tile_dot"></i>
+            </div>
+          </div>
+          <div class="logo-tile">
+            <span class="logo-mark ">○ circle</span>
+            <div class="logo-tile_content">
+              <span class="logo-tile_label">SEO</span>
+              <p>Technische Audits, Keyword-Strategien und On-Page-Optimierung für bessere Rankings.</p>
+              <i class="logo-tile_dot"></i>
+            </div>
+          </div>
+          <div class="logo-tile">
+            <span class="logo-mark logo-mark_bold">▲</span>
+            <div class="logo-tile_content">
+              <span class="logo-tile_label">Marketing</span>
+              <p>Content-Strategien, die informieren, begeistern und deine Zielgruppe zu Kund:innen machen.</p>
+              <i class="logo-tile_dot"></i>
+            </div>
+          </div>
+          <div class="logo-tile">
+            <span class="logo-mark logo-mark_small">HYPER<br>BEST</span>
+            <div class="logo-tile_content">
+              <span class="logo-tile_label">Social Media</span>
+              <p>Wir planen, produzieren und veröffentlichen Content, der deine Community wachsen lässt.</p>
+              <i class="logo-tile_dot"></i>
+            </div>
+          </div>
+          <div class="logo-tile">
+            <span class="logo-mark logo-mark_bold">▲</span>
+            <div class="logo-tile_content">
+              <span class="logo-tile_label">Performance</span>
+              <p>Bezahlte Kampagnen auf Google, Meta und Co., datengetrieben und auf Ergebnisse fokussiert.</p>
+              <i class="logo-tile_dot"></i>
+            </div>
+          </div>
+          <div class="logo-tile">
+            <span class="logo-mark ">⬡ acme</span>
+            <div class="logo-tile_content">
+              <span class="logo-tile_label">E-Mail Marketing</span>
+              <p>Automatisierte Mail-Flows, die Leads pflegen, Kund:innen zurückholen und Umsatz steigern.</p>
+              <i class="logo-tile_dot"></i>
+            </div>
+          </div>
+          <div class="logo-tile">
+            <span class="logo-mark logo-mark_small">HYPER<br>BEST</span>
+            <div class="logo-tile_content">
+              <span class="logo-tile_label">Analytics</span>
+              <p>Setup und Betreuung von GA4, Hotjar und Tag Manager für Insights, die du wirklich nutzen kannst.</p>
+              <i class="logo-tile_dot"></i>
+            </div>
+          </div>
+          <div class="logo-tile">
+            <span class="logo-mark ">⬡ acme</span>
+            <div class="logo-tile_content">
+              <span class="logo-tile_label">Creative Direction</span>
+              <p>Wir führen Kampagnen und Projekte mit klarer visueller Vision und konsistenter Markenhaltung.</p>
+              <i class="logo-tile_dot"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Why choose us -->
+    <section class="section section-why" id="why">
+      <div class="why-sticky">
+      <div class="container-large">
+        <div class="divider"></div>
+        <div class="split-grid">
+          <div class="split-grid_left" data-reveal>
+            <span class="eyebrow has-dot">Warum Wonderland</span>
+            <p class="text-small">Von Design bis Development ist jede Leistung darauf ausgelegt, Prozesse zu vereinfachen und die Wirkung deiner Marke zu verstärken.</p>
+          </div>
+          <div class="split-grid_right">
+            <h2 class="heading-statement" data-reveal>Klar aufgebaut und im Fluss: Unser Prozess gibt <span class="highlight-text">deiner Marke Raum zu wachsen</span>, damit du dich auf das konzentrieren kannst, was zählt.</h2>
+          </div>
+        </div>
+
+        <div class="feature-grid" data-feature-scrub>
+          <div class="feature-card is-image">
+            <img src="https://picsum.photos/seed/wonderland-f1/700/700" alt="">
+            <p>Individuelle Designlösungen für jede Marke und jede Branche.</p>
+          </div>
+          <div class="feature-card is-image">
+            <img src="https://picsum.photos/seed/wonderland-f2/700/700" alt="">
+            <p>Websites, Markensysteme, Assets und Interaktionen in einem nahtlosen Flow.</p>
+          </div>
+          <div class="feature-card is-accent">
+            <h3>Besser gestalten.<br>Gemeinsam.</h3>
+            <p>Eingebaute Feedback-Schleifen, geteilte Bibliotheken und Zusammenarbeit in Echtzeit.</p>
+          </div>
+          <div class="feature-card is-image">
+            <img src="https://picsum.photos/seed/wonderland-f3/700/700" alt="">
+            <p>Wir schützen deine Arbeit mit sauberer Versionierung, klaren Rechten und verlässlicher Infrastruktur.</p>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="section section-team">
+      <div class="container-large">
+        <div class="divider"></div>
+        <div class="team-head">
+          <span class="eyebrow has-dot" data-reveal>Das Team</span>
+          <p class="text-small" data-reveal>Bei Studio Wonderland glauben wir, dass gutes Design mühelos wirken sollte. Deshalb gestalten wir Marken und digitale Erlebnisse, die klar, intuitiv und auf Wirkung gebaut sind. <span class="text-muted">Kein Ballast, kein Rätselraten, nur kluge Kreation, die schnell vorankommt.</span></p>
+          <p class="text-small" data-reveal>Hinter Studio Wonderland steht Franziska Horst mit einem Netzwerk aus Designer:innen, Entwickler:innen und kreativen Köpfen. Von der sauberen Übergabe bis zur Zusammenarbeit in Echtzeit ist jedes Detail so gedacht, dass deine Vision im Takt bleibt. Denn wenn Design im Einklang funktioniert, folgt alles andere von selbst.</p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card" data-reveal>
+            <div class="team-card_image"><img src="https://picsum.photos/seed/wonderland-t1/800/850" alt="Franziska Horst"></div>
+            <div class="team-card_content">
+              <h3>Franziska H.</h3>
+              <span>Gründerin — Creative Director</span>
+            </div>
+          </article>
+          <article class="team-card" data-reveal>
+            <div class="team-card_image"><img src="https://picsum.photos/seed/wonderland-t2/800/850" alt="Jonas K."></div>
+            <div class="team-card_content">
+              <h3>Jonas K.</h3>
+              <span>Developer — Webflow Partner</span>
+            </div>
+          </article>
+          <article class="team-card" data-reveal>
+            <div class="team-card_image"><img src="https://picsum.photos/seed/wonderland-t3/800/850" alt="Lena M."></div>
+            <div class="team-card_content">
+              <h3>Lena M.</h3>
+              <span>Designerin — Motion &amp; Illustration</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-testimonials">
+      <div class="container-medium">
+        <h2 class="heading-statement" data-reveal>Erfahre, wie Marken mit Studio Wonderland ihr <span class="highlight-text">Design aufs nächste Level</span> heben, kreative Workflows vereinfachen und ohne Rätselraten wachsen.</h2>
+        <p class="text-small offset-right" data-reveal>Von jungen Startups bis zu etablierten Marken: Studio Wonderland hilft Teams, kreative Klarheit zu gewinnen, schneller zu liefern und echte Ergebnisse zu erzielen. Aber verlass dich nicht nur auf unser Wort, hör, wie Kund:innen ihre Visuals transformieren, ihre Präsenz skalieren und durch durchdachtes Design im Takt bleiben.</p>
+      </div>
+
+      <div class="container-large">
+        <div class="testimonial-slider" data-reveal id="testimonialSlider">
+          <div class="testimonial-track">
+            <article class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-card_top"><span class="testimonial-index">(01)</span><span class="testimonial-dot"></span></div>
+                <div class="testimonial-card_body">
+                  <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+                  <p>Mit Studio Wonderland haben wir ein Team gefunden, das komplexe Ideen in elegante digitale Lösungen übersetzt. Der Anspruch an Qualität und Innovation gibt uns die Sicherheit, uns in einem sich wandelnden Markt klar zu positionieren.</p>
+                  <p>Wir schätzen das tiefe Verständnis für Design und Strategie, das uns erlaubt hat, schneller zu wachsen und <span class="text-muted">unser Kundenerlebnis über alle Plattformen zu optimieren.</span></p>
+                </div>
+                <div class="testimonial-card_author">
+                  <h4>Anna Berger</h4>
+                  <span>Co-Founderin von Lumen Labs</span>
+                </div>
+              </div>
+              <div class="testimonial-image"><img src="https://picsum.photos/seed/wonderland-q1/900/900" alt=""></div>
+            </article>
+            <article class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-card_top"><span class="testimonial-index">(02)</span><span class="testimonial-dot"></span></div>
+                <div class="testimonial-card_body">
+                  <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+                  <p>Franziska hat unsere Marke in wenigen Wochen komplett neu gedacht. Vom ersten Konzept bis zum Launch war jeder Schritt transparent, präzise und mit einem Blick fürs Detail, den man selten findet.</p>
+                  <p>Das Ergebnis: eine Website, die sich anfühlt wie wir, nur <span class="text-muted">klarer, schneller und deutlich überzeugender.</span></p>
+                </div>
+                <div class="testimonial-card_author">
+                  <h4>Malte Richter</h4>
+                  <span>Geschäftsführer von Kontur Studio</span>
+                </div>
+              </div>
+              <div class="testimonial-image"><img src="https://picsum.photos/seed/wonderland-q2/900/900" alt=""></div>
+            </article>
+          </div>
+          <div class="testimonial-nav">
+            <button class="testimonial-arrow" data-dir="-1" aria-label="Vorheriges Testimonial"><svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5m0 0l6-6m-6 6l6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button class="testimonial-arrow" data-dir="1" aria-label="Nächstes Testimonial"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Big image + wordmark -->
+    <section class="section section-showcase">
+      <div class="showcase-sticky">
+      <div class="showcase-card">
+        <img src="https://picsum.photos/seed/wonderland-red/1800/1400" alt="" class="showcase-image" data-parallax-slow>
+        <div class="showcase-tint"></div>
+        <div class="showcase-wordmark">
+          <span class="wordmark is-accent" data-split-letters-scrub aria-hidden="true">wonderland</span>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section section-stats">
+      <div class="container-large">
+        <div class="stats-grid" data-reveal-stagger>
+          <div class="stat"><h2 data-counter data-target="120" data-suffix="+">0+</h2><span>Umgesetzte Projekte</span></div>
+          <div class="stat"><h2 data-counter data-target="3" data-suffix="x">0x</h2><span>Schnellere Umsetzung</span></div>
+          <div class="stat"><h2 data-counter data-target="98" data-suffix="%">0%</h2><span>Weiterempfehlungsrate</span></div>
+          <div class="stat"><h2 data-counter data-target="10" data-suffix="k+">0k+</h2><span>Kreative Stunden</span></div>
+        </div>
+        <div class="divider"></div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section-pricing" id="pricing">
+      <div class="container-medium">
+        <h2 class="heading-statement" data-reveal>Flexible Pakete, die mit deinen kreativen Anforderungen wachsen. Keine versteckten Kosten, keine lange Bindung, nur die Design-Power, die deine Marke verdient.</h2>
+        <p class="text-small offset-right" data-reveal>Ob du deine Marke gerade launchst oder deinen kreativen Output skalierst: Studio Wonderland bietet flexible Pakete für dein Team. Starte mit dem, was jetzt passt, und erweitere, wenn deine Vision wächst. Klare Preise, keine Überraschungen, volle kreative Kraft.</p>
+      </div>
+      <div class="container-small">
+        <div class="pricing-grid" data-reveal>
+          <div class="pricing-side">
+            <div class="pricing-side_image"><img src="https://picsum.photos/seed/wonderland-price/700/800" alt=""></div>
+            <span class="pricing-side_label">Design-Abo</span>
+            <p>Bei Studio Wonderland glauben wir, dass gute Gestaltung der Schlüssel zu nachhaltigem Erfolg ist.</p>
+          </div>
+          <div class="pricing-main">
+            <div class="pricing-main_head">
+              <h3>Monatliches Abo</h3>
+              <span>Jederzeit kündbar</span>
+            </div>
+            <span class="pricing-tag">Was enthalten ist</span>
+            <div class="divider"></div>
+            <ul class="pricing-list">
+              <li>Individuelle Design-Assets</li>
+              <li>Social-Media-Visuals inklusive</li>
+              <li>Unbegrenzte Korrekturschleifen</li>
+              <li>Zugriff auf editierbare Quelldateien</li>
+              <li>Persönliche Design-Ansprechpartnerin</li>
+              <li>Aufbau deiner Brand Guidelines</li>
+              <li>Umsetzung in 2 bis 3 Werktagen</li>
+              <li>Monatlicher Performance-Check-in</li>
+            </ul>
+            <div class="pricing-bottom">
+              <a href="#contact" class="primary-button">
+                <span class="primary-button_text"><span>15-Min-Call buchen</span><span>15-Min-Call buchen</span></span>
+                <span class="primary-button_arrow"><svg viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              </a>
+              <span class="pricing-price">3.500 €</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-faq" id="faq">
+      <div class="container-small">
+        <div class="faq-list" data-reveal-stagger>
+          <div class="faq-item">
+            <button class="faq-top" aria-expanded="false">
+              <span>Wie läuft der Designprozess ab?</span>
+              <span class="faq-arrow"><svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+            <div class="faq-bottom"><div class="faq-bottom_content"><p>Der Designprozess umfasst in der Regel mehrere Phasen: Recherche, Ideenfindung, Konzeptentwicklung, Gestaltung und Feinschliff. Eine offene Kommunikation zwischen dir und dem Studio ist dabei entscheidend, damit das Ergebnis genau deine Erwartungen trifft.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-top" aria-expanded="false">
+              <span>Was kostet die Zusammenarbeit mit Studio Wonderland?</span>
+              <span class="faq-arrow"><svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+            <div class="faq-bottom"><div class="faq-bottom_content"><p>Die Kosten hängen vom Umfang, der Komplexität und dem Zeitrahmen deines Projekts ab. Neben dem monatlichen Design-Abo bieten wir auch Projektpauschalen an. Nach einem kurzen Erstgespräch erhältst du ein transparentes Angebot ohne versteckte Kosten.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-top" aria-expanded="false">
+              <span>Welche Leistungen bietet das Studio an?</span>
+              <span class="faq-arrow"><svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+            <div class="faq-bottom"><div class="faq-bottom_content"><p>Studio Wonderland bietet Branding, Logo-Design, Webdesign, UX-Design, Webflow-Entwicklung, Motion Design und Printgestaltung. Auf Wunsch unterstützen wir auch bei Social Media, Content-Erstellung und Kampagnen.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-top" aria-expanded="false">
+              <span>Wie finde ich das richtige Design-Studio?</span>
+              <span class="faq-arrow"><svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+            <div class="faq-bottom"><div class="faq-bottom_content"><p>Schau dir das Portfolio an, verstehe den Arbeitsprozess und achte auf die Art der Kommunikation. Wichtig ist, dass das Studio deine Vision teilt und die Qualität liefert, die du erwartest. Ein unverbindliches Kennenlernen hilft, das schnell herauszufinden.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-top" aria-expanded="false">
+              <span>Was ist Studio Wonderland?</span>
+              <span class="faq-arrow"><svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+            <div class="faq-bottom"><div class="faq-bottom_content"><p>Studio Wonderland ist das Design-Studio von Franziska Horst. Wir gestalten visuelle Identitäten, Websites und digitale Erlebnisse, die Unternehmen helfen, ihre Botschaft klar zu kommunizieren und am Markt sichtbar zu werden.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section class="section section-news" id="news">
+      <div class="container-large">
+        <div class="news-head" data-reveal>
+          <span class="eyebrow is-large">News &amp; Insights</span>
+          <a href="#" class="text-link is-caps"><span class="text-link_inner"><span>Alle ansehen</span><span>Alle ansehen</span></span></a>
+        </div>
+        <div class="news-grid">
+          <a href="#" class="news-card" data-reveal>
+            <div class="news-card_image"><img src="https://picsum.photos/seed/wonderland-n1/900/600" alt=""></div>
+            <span class="news-card_title">Die Zukunft ist responsiv</span>
+            <p>Wie sich Branding, Werbung und digitale Erlebnisse in einer ständig wandelnden Landschaft neu erfinden.</p>
+          </a>
+          <a href="#" class="news-card" data-reveal>
+            <div class="news-card_image"><img src="https://picsum.photos/seed/wonderland-n2/900/600" alt=""></div>
+            <span class="news-card_title">Tempo ohne Kompromisse</span>
+            <p>Warum Innovation mit der richtigen Haltung beginnt und wie du sie fest in deinen Prozess einbaust.</p>
+          </a>
+          <a href="#" class="news-card" data-reveal>
+            <div class="news-card_image"><img src="https://picsum.photos/seed/wonderland-n3/900/600" alt=""></div>
+            <span class="news-card_title">Design, das Ergebnisse liefert</span>
+            <p>Kreative Vision trifft technisches Know-how: So entstehen Websites, die wirklich performen und wachsen.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="footer-trigger">
+    <footer class="footer" id="contact">
+      <div class="footer-card">
+        <div class="footer-top">
+          <span class="wordmark is-footer" data-split-letters-scroll aria-label="wonderland">wonderland</span>
+          <span class="wordmark-sub">studio</span>
+        </div>
+        <div class="divider is-dark"></div>
+        <div class="footer-grid">
+          <div class="footer-cta" data-reveal>
+            <p>Lass uns gemeinsam etwas Großartiges bauen. Ob du ein konkretes Projekt im Kopf hast oder einfach Hallo sagen möchtest: Wir freuen uns, von dir zu hören.</p>
+            <a href="mailto:hello@studiowonderland.de" class="primary-button is-light">
+              <span class="primary-button_text"><span>15-Min-Call buchen</span><span>15-Min-Call buchen</span></span>
+              <span class="primary-button_arrow"><svg viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+          </div>
+          <div class="footer-links" data-reveal-stagger>
+            <div class="footer-col">
+              <span class="footer-col_title">Sitemap</span>
+              <a href="#">Home</a><a href="#studio">Studio</a><a href="#works">Arbeiten</a><a href="#news">Blog</a><a href="#contact">Kontakt</a>
+            </div>
+            <div class="footer-col">
+              <span class="footer-col_title">Aktuelle Arbeiten</span>
+              <a href="#works">Nord</a><a href="#works">Haven</a><a href="#works">Pulse</a><a href="#works">Orbit</a>
+            </div>
+            <div class="footer-col">
+              <span class="footer-col_title">Social</span>
+              <a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">Behance</a><a href="#">Pinterest</a>
+            </div>
+            <div class="footer-col">
+              <span class="footer-col_title">Sonstiges</span>
+              <a href="#">Impressum</a><a href="#">Datenschutz</a><a href="#">Style Guide</a><a href="#">Changelog</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span class="footer-copy">Copyright © 2026 <span>Studio Wonderland by Franziska Horst</span></span>
+          <div class="footer-social">
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 001.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 2.3 1.7 3.8 4 4v3.3c-1.5 0-2.9-.5-4-1.3v6.3a5.7 5.7 0 11-5.7-5.7c.3 0 .6 0 .9.1V13a2.4 2.4 0 10 1.5 2.3V3h3.3z"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.4V21h3.1z"/></svg></a>
+            <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3l-6.8 7.8L21.7 21h-6.2l-4.4-5.7L6 21H3l7.3-8.3L2.6 3h6.3l4 5.2L17.5 3zm-1 16.2h1.7L7 4.7H5.2l11.3 14.5z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 8.5H3.3V21h3.2V8.5zM4.9 3a1.9 1.9 0 100 3.8 1.9 1.9 0 000-3.8zM21 13.3c0-3.5-1.9-5.1-4.4-5.1-2 0-2.9 1.1-3.4 1.9V8.5H10V21h3.2v-6.9c0-1.8.9-2.6 2.1-2.6 1.3 0 2.4.8 2.4 2.7V21H21v-7.7z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    </div>
+
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.2.3/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
